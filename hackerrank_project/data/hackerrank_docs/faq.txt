@@ -1,0 +1,5 @@
+HackerRank supports multiple programming languages including Java, Python, C++, and more.
+
+If you cannot log in, try resetting your password using the "Forgot Password" option.
+
+If the code editor is not loading, try clearing your browser cache or switching browsers.

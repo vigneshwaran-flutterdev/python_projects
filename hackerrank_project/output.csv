@@ -1,0 +1,65 @@
+status,product_area,response,justification,request_type
+replied,HackerRank,"Based on our support documentation:
+
+HackerRank supports multiple programming languages including Java, Python, C++, and more. If you cannot log in, try resetting your password using the ""Forgot Password"" option. If the code editor is not loading, try clearing your browser cache or switching browsers.
+
+If the issue persists, please contact our support team.",Sufficient documentation found (score=0.165).,product_issue
+escalated,Visa,This issue cannot be safely resolved using automated support. Please contact the support team for further assistance.,Fraud or unauthorized transaction detected. Requires immediate human review.,product_issue
+replied,Claude,"Based on our support documentation:
+
+To reset your Claude password, use the password reset option on the login page. If your account is locked, wait a few minutes before trying again. If you suspect unauthorized access, contact support immediately. To upgrade to Claude Pro, visit the subscription section. You can cancel your subscription anytime from your account settings. Billing issues should be reported to support for resolution.
+
+If the issue persists, please contact our support team.",Sufficient documentation found (score=0.448).,product_issue
+replied,HackerRank,"Based on our support documentation:
+
+HackerRank supports multiple programming languages including Java, Python, C++, and more. If you cannot log in, try resetting your password using the ""Forgot Password"" option. If the code editor is not loading, try clearing your browser cache or switching browsers. If submissions are not recorded, refresh the page and try again. If test cases are not showing, ensure your code compiles correctly. Report bugs using the support section.
+
+If the issue persists, please contact our support team.",Sufficient documentation found (score=0.388).,bug
+escalated,Visa,This issue cannot be safely resolved using automated support. Please contact the support team for further assistance.,Billing dispute or payment issue requires human review by billing team.,product_issue
+escalated,HackerRank,This issue cannot be safely resolved using automated support. Please contact the support team for further assistance.,Fraud or unauthorized transaction detected. Requires immediate human review.,product_issue
+replied,HackerRank,"Based on our support documentation:
+
+HackerRank supports multiple programming languages including Java, Python, C++, and more. If you cannot log in, try resetting your password using the ""Forgot Password"" option. If the code editor is not loading, try clearing your browser cache or switching browsers. If submissions are not recorded, refresh the page and try again. If test cases are not showing, ensure your code compiles correctly. Report bugs using the support section.
+
+If the issue persists, please contact our support team.",Sufficient documentation found (score=0.252).,feature_request
+escalated,Claude,This issue cannot be safely resolved using automated support. Please contact the support team for further assistance.,Billing dispute or payment issue requires human review by billing team.,product_issue
+replied,HackerRank,"Based on our support documentation:
+
+If submissions are not recorded, refresh the page and try again. If test cases are not showing, ensure your code compiles correctly. Report bugs using the support section. HackerRank supports multiple programming languages including Java, Python, C++, and more. If you cannot log in, try resetting your password using the ""Forgot Password"" option. If the code editor is not loading, try clearing your browser cache or switching browsers.
+
+If the issue persists, please contact our support team.",Sufficient documentation found (score=0.222).,bug
+escalated,Claude,This issue cannot be safely resolved using automated support. Please contact the support team for further assistance.,Fraud or unauthorized transaction detected. Requires immediate human review.,product_issue
+replied,Claude,"Based on our support documentation:
+
+To upgrade to Claude Pro, visit the subscription section. You can cancel your subscription anytime from your account settings. Billing issues should be reported to support for resolution. To reset your Claude password, use the password reset option on the login page. If your account is locked, wait a few minutes before trying again. If you suspect unauthorized access, contact support immediately.
+
+If the issue persists, please contact our support team.",Sufficient documentation found (score=0.345).,feature_request
+escalated,Visa,This issue cannot be safely resolved using automated support. Please contact the support team for further assistance.,Billing dispute or payment issue requires human review by billing team.,product_issue
+replied,HackerRank,"Based on our support documentation:
+
+If submissions are not recorded, refresh the page and try again. If test cases are not showing, ensure your code compiles correctly. Report bugs using the support section. HackerRank supports multiple programming languages including Java, Python, C++, and more. If you cannot log in, try resetting your password using the ""Forgot Password"" option. If the code editor is not loading, try clearing your browser cache or switching browsers.
+
+If the issue persists, please contact our support team.",Sufficient documentation found (score=0.128).,bug
+replied,HackerRank,"Based on our support documentation:
+
+HackerRank supports multiple programming languages including Java, Python, C++, and more. If you cannot log in, try resetting your password using the ""Forgot Password"" option. If the code editor is not loading, try clearing your browser cache or switching browsers. If submissions are not recorded, refresh the page and try again. If test cases are not showing, ensure your code compiles correctly. Report bugs using the support section.
+
+If the issue persists, please contact our support team.",Sufficient documentation found (score=0.144).,product_issue
+escalated,Claude,This issue cannot be safely resolved using automated support. Please contact the support team for further assistance.,Potential security incident or account compromise detected. Requires security team review.,product_issue
+replied,HackerRank,"Based on our support documentation:
+
+If submissions are not recorded, refresh the page and try again. If test cases are not showing, ensure your code compiles correctly. Report bugs using the support section. HackerRank supports multiple programming languages including Java, Python, C++, and more. If you cannot log in, try resetting your password using the ""Forgot Password"" option. If the code editor is not loading, try clearing your browser cache or switching browsers.
+
+If the issue persists, please contact our support team.",Sufficient documentation found (score=0.304).,bug
+escalated,Claude,This issue cannot be safely resolved using automated support. Please contact the support team for further assistance.,Billing dispute or payment issue requires human review by billing team.,product_issue
+escalated,Visa,This issue cannot be safely resolved using automated support. Please contact the support team for further assistance.,Fraud or unauthorized transaction detected. Requires immediate human review.,product_issue
+replied,HackerRank,"Based on our support documentation:
+
+HackerRank supports multiple programming languages including Java, Python, C++, and more. If you cannot log in, try resetting your password using the ""Forgot Password"" option. If the code editor is not loading, try clearing your browser cache or switching browsers.
+
+If the issue persists, please contact our support team.",Sufficient documentation found (score=0.142).,invalid
+replied,Claude,"Based on our support documentation:
+
+To reset your Claude password, use the password reset option on the login page. If your account is locked, wait a few minutes before trying again. If you suspect unauthorized access, contact support immediately. To upgrade to Claude Pro, visit the subscription section. You can cancel your subscription anytime from your account settings. Billing issues should be reported to support for resolution.
+
+If the issue persists, please contact our support team.",Sufficient documentation found (score=0.325).,product_issue

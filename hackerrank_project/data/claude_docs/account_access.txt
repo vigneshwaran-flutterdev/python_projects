@@ -1,0 +1,5 @@
+To reset your Claude password, use the password reset option on the login page.
+
+If your account is locked, wait a few minutes before trying again.
+
+If you suspect unauthorized access, contact support immediately.

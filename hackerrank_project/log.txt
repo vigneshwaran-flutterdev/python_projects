@@ -1,0 +1,224 @@
+Support Triage Agent - Processing Log
+Generated: 2026-05-01 17:04:23
+======================================================================
+
+Ticket ID    : T001
+Subject      : Cannot log into my HackerRank account
+Request Type : Account Access
+Product Area : HackerRank
+Decision     : ANSWER
+Sim Score    : 0.1652
+Chunks Found : 1
+Reason       : Sufficient documentation found (score=0.165).
+Sources      : faq.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T002
+Subject      : Unauthorized transaction on my Visa card
+Request Type : Fraud
+Product Area : Visa
+Decision     : ESCALATE
+Sim Score    : 0.2266
+Chunks Found : 2
+Reason       : Fraud or unauthorized transaction detected. Requires immediate human review.
+Sources      : transactions.txt, fraud_security.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T003
+Subject      : How do I reset my password on Claude?
+Request Type : Account Access
+Product Area : Claude
+Decision     : ANSWER
+Sim Score    : 0.4477
+Chunks Found : 2
+Reason       : Sufficient documentation found (score=0.448).
+Sources      : faq_billing.txt, account_access.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T004
+Subject      : HackerRank code editor not loading
+Request Type : Bug
+Product Area : HackerRank
+Decision     : ANSWER
+Sim Score    : 0.3881
+Chunks Found : 2
+Reason       : Sufficient documentation found (score=0.388).
+Sources      : faq.txt, bugs.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T005
+Subject      : Dispute a charge on my Visa bill
+Request Type : Billing
+Product Area : Visa
+Decision     : ESCALATE
+Sim Score    : 0.3185
+Chunks Found : 2
+Reason       : Billing dispute or payment issue requires human review by billing team.
+Sources      : fraud_security.txt, transactions.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T006
+Subject      : Someone hacked my HackerRank account
+Request Type : Fraud
+Product Area : HackerRank
+Decision     : ESCALATE
+Sim Score    : 0.1597
+Chunks Found : 1
+Reason       : Fraud or unauthorized transaction detected. Requires immediate human review.
+Sources      : faq.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T007
+Subject      : What programming languages does HackerRank support?
+Request Type : FAQ
+Product Area : HackerRank
+Decision     : ANSWER
+Sim Score    : 0.2520
+Chunks Found : 2
+Reason       : Sufficient documentation found (score=0.252).
+Sources      : faq.txt, bugs.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T008
+Subject      : How do I cancel my Claude Pro subscription?
+Request Type : Billing
+Product Area : Claude
+Decision     : ESCALATE
+Sim Score    : 0.4185
+Chunks Found : 2
+Reason       : Billing dispute or payment issue requires human review by billing team.
+Sources      : faq_billing.txt, account_access.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T009
+Subject      : HackerRank test results not showing
+Request Type : Bug
+Product Area : HackerRank
+Decision     : ANSWER
+Sim Score    : 0.2217
+Chunks Found : 2
+Reason       : Sufficient documentation found (score=0.222).
+Sources      : faq.txt, bugs.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T010
+Subject      : Suspicious login to my Claude account
+Request Type : Fraud
+Product Area : Claude
+Decision     : ESCALATE
+Sim Score    : 0.2370
+Chunks Found : 2
+Reason       : Fraud or unauthorized transaction detected. Requires immediate human review.
+Sources      : faq_billing.txt, account_access.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T011
+Subject      : How to upgrade to Claude Pro?
+Request Type : FAQ
+Product Area : Claude
+Decision     : ANSWER
+Sim Score    : 0.3453
+Chunks Found : 2
+Reason       : Sufficient documentation found (score=0.345).
+Sources      : faq_billing.txt, account_access.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T012
+Subject      : Visa card charged for something I never bought
+Request Type : Billing
+Product Area : Visa
+Decision     : ESCALATE
+Sim Score    : 0.3204
+Chunks Found : 2
+Reason       : Billing dispute or payment issue requires human review by billing team.
+Sources      : transactions.txt, fraud_security.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T013
+Subject      : HackerRank submission not being recorded
+Request Type : Bug
+Product Area : HackerRank
+Decision     : ANSWER
+Sim Score    : 0.1280
+Chunks Found : 2
+Reason       : Sufficient documentation found (score=0.128).
+Sources      : faq.txt, bugs.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T014
+Subject      : Cannot enable 2FA on my HackerRank account
+Request Type : Account Access
+Product Area : HackerRank
+Decision     : ANSWER
+Sim Score    : 0.1435
+Chunks Found : 2
+Reason       : Sufficient documentation found (score=0.144).
+Sources      : faq.txt, bugs.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T015
+Subject      : API key exposed in public GitHub repository
+Request Type : Account Access
+Product Area : Claude
+Decision     : ESCALATE
+Sim Score    : 0.1718
+Chunks Found : 2
+Reason       : Potential security incident or account compromise detected. Requires security team review.
+Sources      : faq_billing.txt, account_access.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T016
+Subject      : How to report a bug on HackerRank?
+Request Type : Bug
+Product Area : HackerRank
+Decision     : ANSWER
+Sim Score    : 0.3041
+Chunks Found : 2
+Reason       : Sufficient documentation found (score=0.304).
+Sources      : faq.txt, bugs.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T017
+Subject      : Claude giving wrong billing amount
+Request Type : Billing
+Product Area : Claude
+Decision     : ESCALATE
+Sim Score    : 0.2752
+Chunks Found : 2
+Reason       : Billing dispute or payment issue requires human review by billing team.
+Sources      : faq_billing.txt, account_access.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T018
+Subject      : Visa card lost and possible fraud
+Request Type : Fraud
+Product Area : Visa
+Decision     : ESCALATE
+Sim Score    : 0.4478
+Chunks Found : 2
+Reason       : Fraud or unauthorized transaction detected. Requires immediate human review.
+Sources      : transactions.txt, fraud_security.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T019
+Subject      : HackerRank team permissions not working
+Request Type : Permissions
+Product Area : HackerRank
+Decision     : ANSWER
+Sim Score    : 0.1423
+Chunks Found : 1
+Reason       : Sufficient documentation found (score=0.142).
+Sources      : faq.txt
+----------------------------------------------------------------------
+
+Ticket ID    : T020
+Subject      : Claude account locked after login attempts
+Request Type : Account Access
+Product Area : Claude
+Decision     : ANSWER
+Sim Score    : 0.3247
+Chunks Found : 2
+Reason       : Sufficient documentation found (score=0.325).
+Sources      : faq_billing.txt, account_access.txt
+----------------------------------------------------------------------
+

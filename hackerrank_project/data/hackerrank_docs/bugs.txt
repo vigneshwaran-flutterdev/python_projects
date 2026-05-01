@@ -1,0 +1,5 @@
+If submissions are not recorded, refresh the page and try again.
+
+If test cases are not showing, ensure your code compiles correctly.
+
+Report bugs using the support section.
